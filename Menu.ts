@@ -1,11 +1,15 @@
 import readlinesync = require("readline-sync");
 import { colors } from './src/util/Colors';
-
+import { ProdutoVestuario } from "./src/model/ProdutoVestuario";
 
 export function main() {
     let opcao: number;
     console.log("\nCriar Contas\n");
     while (true) {
+
+        const camisa = new ProdutoVestuario(1, "Camiseta polo", 89.90, "M", "Amarela")
+        camisa.aplicarDesconto(20);
+        camisa.exibirDados();
 
         console.log(colors.bg.black, colors.fg.yellow,
             "*****************************************************");
