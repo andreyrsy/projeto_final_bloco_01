@@ -36,7 +36,7 @@ export class ProdutoEscolar extends Produto {
         Nome: ${this.nome}
         Preço: R$ ${this.preco.toFixed(2)}
         Marca: ${this._marca}
-        Tipo: ${this._tipo})
+        Tipo: ${this._tipo}
         ============================
         `);
     }

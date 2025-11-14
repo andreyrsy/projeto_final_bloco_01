@@ -29,6 +29,9 @@ export abstract class Produto {
     }
 
     set preco(preco: number) {
+        if (preco < 0) {
+            throw new Error("Preco nao pode ser negativo");
+        }
         this._preco = preco;
     }
 
@@ -44,5 +47,17 @@ export abstract class Produto {
         Preço: R$ ${this._preco.toFixed(2)}
         ============================
         `);
+    }
+
+    aplicarDesconto(percentual: number): void {
+        if (percentual < 0) {
+            throw new Error("Percentual nao pode ser negativo");
+        }
+        const desconto = this._preco * percentual / 100;
+        let novoPreco = this._preco - desconto;
+        if (novoPreco < 0) {
+            novoPreco = 0;
+        }
+        this.preco = novoPreco;
     }
 }

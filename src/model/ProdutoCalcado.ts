@@ -50,6 +50,6 @@ export class ProdutoCalcado extends Produto {
     }
 
     categoria(): string {
-        return "Calçado";
+        return "Calcado";
     }
 }

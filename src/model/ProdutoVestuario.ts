@@ -51,6 +51,6 @@ export class ProdutoVestuario extends Produto {
     }
 
     categoria(): string {
-        return "Vestuário";
+        return "Vestuario";
     }
 }

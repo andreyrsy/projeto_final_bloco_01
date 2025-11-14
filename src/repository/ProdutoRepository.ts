@@ -5,5 +5,6 @@ export interface ProdutoRepository {
     listarTodos(): Produto[];
     buscarPorId(id: number): Produto | undefined;
     atualizar(id: number, produtoAtualizado: Produto): boolean;
+    atualizarPreco(id: number, novoPreco: number): boolean;
     deletar(id: number): boolean;
 }
